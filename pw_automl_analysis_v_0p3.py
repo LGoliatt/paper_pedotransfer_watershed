@@ -1113,7 +1113,7 @@ def plot_professional_feature_importances(
 save_fig = True
 
 CONFIG = [(f"f{i}_", f'./json_automl_f{i}') for i in range(1,2)]
-CONFIG =[('TDS', './json_automl_tds')]
+CONFIG =[('TDS', './json_automl_hc')]
 
 for BASENAME, FOLDER_PATH in CONFIG:    
     
