@@ -1,0 +1,6 @@
+
+# outputs
+results/
+*.tiff
+*.tif
+/results/final_results.tiff
