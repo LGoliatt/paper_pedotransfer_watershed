@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "script_sha256": "7da1d41f415bc5ac28233d634e7950acc0368a57b5bcde3e4a6ed8ab32abcb03",
+  "data_sha256": "9a427a62f1f18798a818f4b2e302e7615fa522b6c9d2dec539fd94f7f0163fe0",
+  "data_source": "10.17632/hzjsp2yncy.2",
+  "reference": "10.1007/s12665-026-12835-2",
+  "test_size": 0.3,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "scenarios": {
+    "M1": [
+      "mac"
+    ],
+    "M2": [
+      "φe"
+    ],
+    "M3": [
+      "Sand"
+    ],
+    "M4": [
+      "Sand",
+      "Clay",
+      "Silt"
+    ],
+    "M5": [
+      "Sand",
+      "Ds",
+      "OC"
+    ],
+    "M6": [
+      "Clay",
+      "Ds",
+      "OC"
+    ],
+    "M7": [
+      "Sand",
+      "Clay",
+      "Silt",
+      "Ds",
+      "OC"
+    ],
+    "M8": [
+      "Sand",
+      "Clay",
+      "Ds",
+      "φe"
+    ],
+    "M9": [
+      "Sand",
+      "Clay",
+      "Ds",
+      "mac"
+    ],
+    "M10": [
+      "Sand",
+      "Clay",
+      "Silt",
+      "Ds",
+      "mac"
+    ],
+    "M11": [
+      "Sand",
+      "Clay",
+      "Silt",
+      "Ds",
+      "φe"
+    ],
+    "M12": [
+      "Sand",
+      "Clay",
+      "Silt",
+      "Ds",
+      "mac",
+      "OC"
+    ],
+    "M13": [
+      "Sand",
+      "Silt",
+      "Clay",
+      "OC",
+      "Ds",
+      "PT",
+      "mic",
+      "mac",
+      "ƟCC",
+      "φe",
+      "ƟPMP"
+    ]
+  },
+  "models": [
+    "TabICL"
+  ],
+  "model_seed": 42,
+  "ensemble": 8,
+  "batch_size": 8,
+  "device": "cpu",
+  "threads": 4,
+  "checkpoint": "tabicl-regressor-v2-20260212.ckpt",
+  "checkpoint_sha256": null,
+  "baseline_mode": "tuned",
+  "baseline_jobs": 1,
+  "protocol": "holdout",
+  "spatial_groups_sha256": null,
+  "versions": {
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39",
+    "tabicl": "2.2.1",
+    "torch": "2.13.0",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1"
+  },
+  "planned_experiments": 260
+}
